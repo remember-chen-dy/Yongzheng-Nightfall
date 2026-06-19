@@ -1,57 +1,66 @@
-# React + TypeScript + Vite
+# 清宫风云 · 雍正朝历史人物志
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **在线访问：** [https://yunzheng.netlify.app/](https://yunzheng.netlify.app/)
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 这是一座关于什么内容的网站？
 
-## Expanding the ESLint configuration
+《清宫风云》是一座以清朝雍正时期为核心的历史人物介绍网站。
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+在这里，你可以走近那段波谲云诡的宫廷岁月，了解雍正皇帝、年羹尧、隆科多、田文镜、图里琛、张廷玉、李卫、邬思道等历史人物的命运起伏。每个人物都配有画像、生平、功绩、争议与历史评价，试图以更轻松、更具沉浸感的方式，呈现三百年前的朝堂风云。
 
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 网站主要板块
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 1. 人物志
 
-export default tseslint.config({
-  extends: [
-    // other configs...
-    // Enable lint rules for React
-    reactX.configs['recommended-typescript'],
-    // Enable lint rules for React DOM
-    reactDom.configs.recommended,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
+围绕雍正朝核心人物展开，包含：
+
+- **雍正帝**：从雍亲王到九五之尊，勤政与严苛并存的帝王。
+- **年羹尧**：抚远大将军的赫赫战功与盛极而衰的悲剧。
+- **隆科多**：拥立新君的步军统领，权力巅峰后的急转直下。
+- **田文镜**：干练酷吏，雍正改革的坚定执行者。
+- **图里琛**：忠诚干练的满洲大臣。
+- **张廷玉**：三朝老臣，汉臣典范。
+- **李卫**：从捐官到封疆大吏的传奇。
+- **邬思道**：传说中秋毫明断、功成身退的谋士。
+
+每位人物都有独立页面，包含画像、年表、历史评价等内容。
+
+### 2. 人物关系图
+
+以可视化的方式呈现雍正朝主要人物之间的政治关系：君臣、兄弟、政敌、盟友，帮助你快速理清复杂的人物网络。
+
+### 3. 九子夺嫡夜
+
+沉浸式叙事页面，配合古风视觉与背景音乐氛围，讲述康熙驾崩、雍正即位那一个雪夜的故事。页面采用全屏滚动叙事，从上至下推进，营造历史转折时刻的紧张感与宿命感。
+
+### 4. 清宫热榜
+
+假如雍正朝有互联网，会发生什么？
+
+- **雍正的朋友圈**：看他如何吐槽批阅奏折、收获点赞与评论。
+- **皇子群聊「相亲相爱一家人」**：九位皇子的阴阳怪气群聊记录，红包、军功、表情包一应俱全。
+- **年羹尧的微博/奏折合集**：花式请安折的现代吐槽解读，弹幕式点评。
+
+这一板块纯属娱乐，试图用更年轻化的语言，让历史人物鲜活起来。
+
+---
+
+## 设计理念
+
+网站整体采用中国传统宫廷美学：朱红、靛青、金箔、宣纸的配色，辅以卷轴、印章、书法等元素，力求在视觉上营造出清宫的历史感与现代网页的舒适感。
+
+---
+
+## 免责声明
+
+网站中的人物介绍、关系梳理与历史叙事，基于公开历史资料与通俗历史解读，仅供文化普及与兴趣阅读。
+
+「清宫热榜」板块为创意娱乐内容，非严肃历史表述，请勿当作史料引用。
+
+---
+
+**欢迎访问：** [https://yunzheng.netlify.app/](https://yunzheng.netlify.app/)
